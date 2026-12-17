@@ -1,10 +1,13 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#123D72">
+<link rel="manifest" href="./manifest.json">
 <title>ZEACEL</title>
+
 <style>
 *{box-sizing:border-box}
 body{margin:0;font-family:Arial,sans-serif;background:#f1f5fb;color:#172b4d}
@@ -14,7 +17,7 @@ header p{margin-bottom:0}
 main{padding:18px}
 h3{margin-top:22px}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.item{background:white;padding:20px 10px;border-radius:14px;text-align:center;box-shadow:0 2px 8px #0000000d}
+.item{background:white;padding:20px 10px;border-radius:14px;text-align:center}
 .item span{font-size:27px}
 .item b{display:block;margin-top:9px}
 .balance{background:white;padding:18px;border-radius:14px}
@@ -22,16 +25,18 @@ button{background:#123D72;color:white;border:0;padding:12px;border-radius:9px;wi
 footer{text-align:center;color:#777;font-size:12px;padding:25px}
 </style>
 </head>
+
 <body>
 <header>
 <div class="logo">ZEACEL</div>
 <p>Solusi pulsa dan layanan digital Anda</p>
 </header>
+
 <main>
 <div class="balance">
 <b>Selamat Datang di ZEACEL</b>
 <p>Aplikasi penjualan produk digital.</p>
-<button onclick="alert('Fitur saldo akan segera tersedia')">Mulai Transaksi</button>
+<button onclick="alert('Selamat datang di ZEACEL')">Mulai Transaksi</button>
 </div>
 
 <h3>Pilih Layanan</h3>
@@ -44,6 +49,16 @@ footer{text-align:center;color:#777;font-size:12px;padding:25px}
 <div class="item"><span>📋</span><b>Riwayat Transaksi</b></div>
 </div>
 </main>
+
 <footer>ZEACEL © 2026<br>Layanan digital terpercaya</footer>
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js");
+  });
+}
+</script>
+
 </body>
 </html>
