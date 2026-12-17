@@ -1,0 +1,11 @@
+
+{
+  "name": "ZEACEL",
+  "short_name": "ZEACEL",
+  "description": "Aplikasi penjualan pulsa dan layanan digital",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f1f5fb",
+  "theme_color": "#123D72",
+  "orientation": "portrait"
+}
